@@ -1,0 +1,72 @@
+/* ==========================================
+   Restaurant Management System – Custom CSS
+   ========================================== */
+
+body {
+    background-color: #f8f9fa;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar tweak */
+.navbar-brand {
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+}
+
+/* Card hover lift */
+.card {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Bill receipt special style */
+.bill-receipt {
+    border: 2px dashed #dee2e6;
+    background: #fff;
+    font-family: 'Courier New', Courier, monospace;
+}
+.bill-receipt hr {
+    border-top: 1px dashed #adb5bd;
+}
+
+/* Table striped override for better readability */
+.table th {
+    white-space: nowrap;
+}
+
+/* Print: hide navbar and buttons, show only receipt */
+@media print {
+    nav, .btn, footer, form, h2, .alert {
+        display: none !important;
+    }
+    .bill-receipt {
+        border: none;
+        box-shadow: none;
+    }
+    body {
+        background: white;
+    }
+}
+
+/* Footer always at bottom */
+footer {
+    margin-top: auto;
+}
+
+/* Badge padding */
+.badge {
+    font-size: 0.8em;
+    padding: 0.4em 0.65em;
+}
+
+/* Responsive table on small screens */
+@media (max-width: 576px) {
+    .table-responsive {
+        font-size: 0.85rem;
+    }
+}
